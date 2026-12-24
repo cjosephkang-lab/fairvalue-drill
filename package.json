@@ -5,7 +5,7 @@
   "type": "module",
   "homepage": "https://cjosephkang-lab.github.io/fairvalue-drill",
   "scripts": {
-    "dev": "vite --host 0.0.0.0",
+    "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview --host 0.0.0.0",
     "predeploy": "npm run build",
@@ -27,7 +27,7 @@
     "playwright": "^1.61.1",
     "tailwindcss": "latest",
     "typescript": "latest",
-    "vite": "latest",
+    "vite": "^8.4.6",
     "vitest": "^4.1.9"
   }
 }
