@@ -28,6 +28,6 @@
     "tailwindcss": "latest",
     "typescript": "latest",
     "vite": "^8.4.6",
-    "vitest": "^4.1.9"
+    "vitest": "^4.1.12"
   }
 }
